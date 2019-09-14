@@ -35085,6 +35085,12 @@
             "5CAUu5UHCGkjajaRKDDHTBfd5uQa5SYibPVV9943n3dZ1D4u",
             71778446170493484580155,
             "Validator"
+          ],
+          [
+            "5CSMQcLem7pkbSZ7zvWt9S8ZoK62fSqn1vp5v6ACo9t6ttzT",
+            "5Gk1BN7k4LH72ctfC8Rwww3gx3N7XzRNdMrByxH4JGdyWZmA",
+            28081051948247047867530,
+            "Validator"
           ]
         ]
       },
@@ -35432,6 +35438,14 @@
               "aura": "5Cq1ZToTLzrFdUnAfXHfY59UdntChhscUggLKNhUJyYHBJu3",
               "grandpa": "5Cq1ZToTLzrFdUnAfXHfY59UdntChhscUggLKNhUJyYHBJu3",
               "im_online": "5Cq1ZToTLzrFdUnAfXHfY59UdntChhscUggLKNhUJyYHBJu3"
+            }
+          ],
+          [
+            "5CSMQcLem7pkbSZ7zvWt9S8ZoK62fSqn1vp5v6ACo9t6ttzT",
+            {
+              "aura": "5Fz59uU8kmhEehDp2hwFeGq6i31gQgWEtbefSaYuYbTDKuUb",
+              "grandpa": "5Fz59uU8kmhEehDp2hwFeGq6i31gQgWEtbefSaYuYbTDKuUb",
+              "im_online": "5Fz59uU8kmhEehDp2hwFeGq6i31gQgWEtbefSaYuYbTDKuUb"
             }
           ]
         ]
