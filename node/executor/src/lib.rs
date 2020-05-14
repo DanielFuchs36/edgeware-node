@@ -19,14 +19,7 @@
 
 pub use sc_executor::NativeExecutor;
 use sc_executor::native_executor_instance;
-// use sp_runtime_interface::runtime_interface;
-
-// #[runtime_interface]
-// trait MyInterface {
-// 	fn child_storage_kill() {
-// 		println!("We fixed it");
-// 	}
-// }
+use edgeware_runtime_interface;
 
 // Declare an instance of the native executor named `Executor`. Include the wasm binary as the
 // equivalent wasm code.
@@ -36,6 +29,6 @@ native_executor_instance!(
 	edgeware_runtime::native_version,
 	(
 		frame_benchmarking::benchmarking::HostFunctions,
-		// my_interface::HostFunctions
+		edgeware_runtime_interface::storage::HostFunctions,
 	),
 );
