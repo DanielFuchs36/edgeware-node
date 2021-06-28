@@ -2,26 +2,20 @@
   "name": "Edgeware",
   "id": "edgeware",
   "bootNodes": [
-    "/ip4/144.202.61.115/tcp/30333/p2p/12D3KooWANLzpxYCNkgox6udQy8FgsaFtSyUMEQNtBegsARts4p3",
+    "/ip4/155.138.200.66/tcp/30333/p2p/12D3KooWLium99qRvonZgGf6CwFk1oUCve4H8kupRgbUF6LMjYUm",
     "/ip4/107.191.48.39/tcp/30333/p2p/12D3KooWSaPDy66YVfLLxm1fygG4yi27yqWLKC6qeF9DLmRu4FZT",
     "/ip4/66.42.113.164/tcp/30333/p2p/12D3KooWBytbWwTHimReWGyC9gmr1dNieHbij4UmSFrhUy2iwBEC",
     "/ip4/144.202.58.79/tcp/30333/p2p/12D3KooWP3w4ptStTzcex8CKhKh7iY2PfCDF5YptUKLpJaNwThse",
     "/ip4/207.148.13.203/tcp/30333/p2p/12D3KooWEfQUad5eDnqi2BLFo3BGovr2N19gxqwwDFj1uZhqEwqe",
-    "/ip4/207.148.11.222/tcp/30333/p2p/12D3KooWL1X7MzkH6ZFVEfoeSMKEWNrRyXJXaQTphyCGTNpJgPww",
-    "/ip4/149.28.120.45/tcp/30333/p2p/12D3KooWCXC7BXbt2SiwaPrJn7fF82eNbECwX9v134KWsuobH8mh",
-    "/ip4/149.28.115.253/tcp/30333/p2p/12D3KooWAzEp947aWrznJhaA5PWHTGPrJS1BtjuJRpNs2ZRATW3r",
-    "/ip4/66.42.116.197/tcp/30333/p2p/12D3KooWGW3QyXAifwgeD4oY679L3bVeHBNDwKpVKDuPcbEs9ENZ",
-    "/ip4/104.207.139.151/tcp/30333/p2p/12D3KooWB2jZb2BCL9jxLyVM5hyVZLww53Ub6usw86NL6ZkPMm15",
+    "/ip4/66.42.85.136/tcp/30333/p2p/12D3KooWGWagpxJ9mpj4VEWq9qXhLsYzqwR12iNtifYXYjcHNrpT",
+    "/ip4/96.30.198.255/tcp/30333/p2p/12D3KooWEaL5YZt6k14F9qZFGrGbu6d8WcFqdig1yBkoGyw9Z29w",
+    "/ip4/96.30.193.31/tcp/30333/p2p/12D3KooWCiSedBWiCW3GqQ6LAuCdS3Dhxwk1CsjAQaJunTRdQbtv",
+    "/ip4/155.138.193.171/tcp/30333/p2p/12D3KooWBTpjcFMSmZj7H2xf91FKF66YgDGy9dEP4odALhvRNVrf",
     "/ip4/45.77.238.189/tcp/30333/p2p/12D3KooWDdpNJU9VoCN65uVwFvUj4t4y68eoFxUYGLxqyLQKnW46",
     "/ip4/209.250.227.147/tcp/30333/p2p/12D3KooWEKSrN4VC8EtxHeV1coP2Z5gqzS4TKmGBmVy4ZauiGGZp",
     "/ip4/202.182.103.213/tcp/30333/p2p/12D3KooWHj8WXkLDvj65imtWCprzVzmoiJGFCMQFWhdKYLAe5b94",
     "/ip4/207.148.77.158/tcp/30333/p2p/12D3KooWSSwdKHsSK7rAN9kUxNcb1o3GGMuctc6XuujNqfuNZ4aZ",
-    "/ip4/140.82.54.194/tcp/30333/p2p/12D3KooWBWhttfyo5w1Q8hJQD7sx7MT8qmH3PqFjfmhrXMGgpUWA",
-    "/ip4/155.138.133.37/tcp/30333/p2p/12D3KooWMGSfQuqDBQ77QELnF14WFwNk8vacnDhb7JDPMxYZNFt9",
-    "/ip4/45.32.171.175/tcp/30333/p2p/12D3KooWG5rdxXpSRCBdFXPqyQi8mEQE5PMrn3UaPxFqvzpJfTwB",
-    "/ip4/45.77.105.248/tcp/30333/p2p/12D3KooWHAFbMqW7PSeM4zYJ5eduuhecjAgqvdjbyTCmMcdHGh3h",
-    "/ip4/144.202.19.214/tcp/30333/p2p/12D3KooWMXkAbrcGrDiWJVcjgEPiHLkDfugmtShPMJizZnEEMFBP",
-    "/ip4/207.246.98.108/tcp/30333/p2p/12D3KooWHsZRXkG7nchkd4ZZPSzQG9Psm9HevPHo78WnL4PSANRi"
+    "/ip4/140.82.54.194/tcp/30333/p2p/12D3KooWBWhttfyo5w1Q8hJQD7sx7MT8qmH3PqFjfmhrXMGgpUWA"
   ],
   "telemetryEndpoints": [
     [
